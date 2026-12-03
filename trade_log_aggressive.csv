@@ -412,3 +412,17 @@ timestamp_utc,action,symbol,detail
 2026-11-24T19:02:38+00:00,SELL,ADI,gain=-15.18% qty=48.677596366 reason=stop_loss
 2026-11-24T19:02:39+00:00,SELL,VRT,"gain=4.35% qty=120.734495656 reason=bad_news:downgrade,downgraded"
 2026-11-24T19:03:01+00:00,BUY,AMD,drop=-8.81% notional=$20000.00 news=clear(3)
+2026-12-03T15:42:36+00:00,SELL,AMD,gain=15.45% qty=48.339512737 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,ANET,gain=19.69% qty=240.39261483 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,APH,gain=15.62% qty=251.109638722 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,CIEN,gain=26.66% qty=171.450820726 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,COHR,gain=46.04% qty=215.016394323 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,ECHO,gain=13.73% qty=237.910431783 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,FIX,gain=15.59% qty=33.121103669 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,GNRC,gain=24.58% qty=95.374291315 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,HOOD,gain=18.70% qty=323.834034974 reason=target_reached
+2026-12-03T15:42:36+00:00,SELL,URI,gain=18.45% qty=20.571352163 reason=target_reached
+2026-12-03T15:43:03+00:00,BUY,COIN,drop=-8.30% notional=$20000.00 news=clear(6)
+2026-12-03T15:43:03+00:00,BUY,DXCM,drop=-14.71% notional=$40000.00 news=clear(2) conviction=HIGH
+2026-12-03T15:43:03+00:00,BUY,HRL,drop=-13.77% notional=$40000.00 news=clear(1) conviction=HIGH
+2026-12-03T15:43:03+00:00,BUY,CRM,drop=-9.77% notional=$20000.00 news=clear(4)

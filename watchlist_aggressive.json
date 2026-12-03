@@ -1,142 +1,43 @@
 {
-  "updated_utc": "2026-11-24T19:03:02+00:00",
+  "updated_utc": "2026-12-03T15:43:03+00:00",
   "drop_threshold_pct": -8.0,
   "high_conviction_pct": -11.0,
   "stocks": [
     {
-      "symbol": "SNDK",
-      "name": "Sandisk",
-      "sector": "Information Technology",
-      "pct_change": -17.82403469101456,
+      "symbol": "DXCM",
+      "name": "Dexcom",
+      "sector": "Health Care",
+      "pct_change": -14.713829100837843,
       "conviction": "high",
-      "status": "blocked_sector_cap",
+      "status": "bought",
       "news_bad": false
     },
     {
-      "symbol": "ADI",
-      "name": "Analog Devices",
-      "sector": "Information Technology",
-      "pct_change": -17.143232389645213,
+      "symbol": "HRL",
+      "name": "Hormel Foods",
+      "sector": "Consumer Staples",
+      "pct_change": -13.774350023627962,
       "conviction": "high",
-      "status": "blocked_sector_cap",
+      "status": "bought",
       "news_bad": false
     },
     {
-      "symbol": "HPE",
-      "name": "Hewlett Packard Enterprise",
+      "symbol": "CRM",
+      "name": "Salesforce",
       "sector": "Information Technology",
-      "pct_change": -16.15576706832733,
-      "conviction": "high",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "sector": "Information Technology",
-      "pct_change": -11.546389479231125,
-      "conviction": "high",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "sector": "Information Technology",
-      "pct_change": -11.048484267772618,
-      "conviction": "high",
-      "status": "blocked_news",
-      "news_bad": true
-    },
-    {
-      "symbol": "LITE",
-      "name": "Lumentum",
-      "sector": "Information Technology",
-      "pct_change": -10.543190237783495,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "TXN",
-      "name": "Texas Instruments",
-      "sector": "Information Technology",
-      "pct_change": -9.51955801651569,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "MPWR",
-      "name": "Monolithic Power Systems",
-      "sector": "Information Technology",
-      "pct_change": -9.085529660309257,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "sector": "Information Technology",
-      "pct_change": -8.807833809824189,
+      "pct_change": -9.765347627855917,
       "conviction": "buy_signal",
       "status": "bought",
       "news_bad": false
     },
     {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "sector": "Information Technology",
-      "pct_change": -8.580902098647424,
+      "symbol": "COIN",
+      "name": "Coinbase",
+      "sector": "Financials",
+      "pct_change": -8.29787358678874,
       "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
+      "status": "bought",
       "news_bad": false
-    },
-    {
-      "symbol": "FLEX",
-      "name": "Flex Ltd.",
-      "sector": "Information Technology",
-      "pct_change": -8.550854648998335,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "P",
-      "name": "Everpure",
-      "sector": "Information Technology",
-      "pct_change": -8.45956402101184,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "KLAC",
-      "name": "KLA Corporation",
-      "sector": "Information Technology",
-      "pct_change": -8.028800976227677,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "TER",
-      "name": "Teradyne",
-      "sector": "Information Technology",
-      "pct_change": -7.8925926552757115,
-      "conviction": "watching",
-      "status": "watching",
-      "news_bad": null
-    },
-    {
-      "symbol": "BE",
-      "name": "Bloom Energy",
-      "sector": "Industrials",
-      "pct_change": -7.814451303362886,
-      "conviction": "watching",
-      "status": "watching",
-      "news_bad": null
     }
   ]
 }
