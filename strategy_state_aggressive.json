@@ -4,6 +4,6 @@
   "trade_dollars": 20000.0,
   "completed_trades": 85,
   "last_adjustment": "ANET cleared target by 6.2pp -> raised sell target to 14.0%; CIEN cleared target by 12.7pp -> raised sell target to 14.5%; COHR cleared target by 31.5pp -> raised sell target to 15.0%; ECHO barely cleared target -> lowered sell target to 14.5%; GNRC cleared target by 10.1pp -> raised sell target to 15.0%",
-  "updated_utc": "2026-12-03T15:43:03+00:00",
+  "updated_utc": "2026-12-04T08:46:57+00:00",
   "risk_exits": 126
 }
