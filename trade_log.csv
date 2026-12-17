@@ -643,3 +643,8 @@ timestamp_utc,action,symbol,detail
 2026-12-03T15:42:10+00:00,BUY,CPRT,drop=-5.83% notional=$20000.00 news=clear(3)
 2026-12-03T15:42:10+00:00,BUY,HRL,drop=-13.80% notional=$20000.00 news=clear(1)
 2026-12-03T15:42:11+00:00,BUY,CRM,drop=-9.62% notional=$20000.00 news=clear(4)
+2026-12-17T18:14:05+00:00,SELL,APP,gain=13.46% qty=50.911287037 reason=target_reached
+2026-12-17T18:14:05+00:00,SELL,CPRT,gain=17.33% qty=716.075546007 reason=target_reached
+2026-12-17T18:14:05+00:00,SELL,CRM,"gain=-9.18% qty=114.836874138 reason=bad_news:downgrade,downgraded"
+2026-12-17T18:14:05+00:00,SELL,CVNA,gain=7.61% qty=276.548534292 reason=target_reached
+2026-12-17T18:14:05+00:00,SELL,FIS,gain=-15.72% qty=703.977120732 reason=stop_loss
