@@ -426,3 +426,6 @@ timestamp_utc,action,symbol,detail
 2026-12-03T15:43:03+00:00,BUY,DXCM,drop=-14.71% notional=$40000.00 news=clear(2) conviction=HIGH
 2026-12-03T15:43:03+00:00,BUY,HRL,drop=-13.77% notional=$40000.00 news=clear(1) conviction=HIGH
 2026-12-03T15:43:03+00:00,BUY,CRM,drop=-9.77% notional=$20000.00 news=clear(4)
+2026-12-17T18:15:01+00:00,SELL,APP,gain=28.31% qty=57.560553732 reason=target_reached
+2026-12-17T18:15:02+00:00,SELL,AVGO,gain=27.48% qty=132.712021223 reason=target_reached
+2026-12-17T18:15:02+00:00,SELL,CRM,"gain=-8.89% qty=115.200679684 reason=bad_news:downgrade,downgraded"

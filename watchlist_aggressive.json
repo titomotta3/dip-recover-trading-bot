@@ -1,43 +1,6 @@
 {
-  "updated_utc": "2026-12-03T15:43:03+00:00",
+  "updated_utc": "2026-12-17T18:15:27+00:00",
   "drop_threshold_pct": -8.0,
   "high_conviction_pct": -11.0,
-  "stocks": [
-    {
-      "symbol": "DXCM",
-      "name": "Dexcom",
-      "sector": "Health Care",
-      "pct_change": -14.713829100837843,
-      "conviction": "high",
-      "status": "bought",
-      "news_bad": false
-    },
-    {
-      "symbol": "HRL",
-      "name": "Hormel Foods",
-      "sector": "Consumer Staples",
-      "pct_change": -13.774350023627962,
-      "conviction": "high",
-      "status": "bought",
-      "news_bad": false
-    },
-    {
-      "symbol": "CRM",
-      "name": "Salesforce",
-      "sector": "Information Technology",
-      "pct_change": -9.765347627855917,
-      "conviction": "buy_signal",
-      "status": "bought",
-      "news_bad": false
-    },
-    {
-      "symbol": "COIN",
-      "name": "Coinbase",
-      "sector": "Financials",
-      "pct_change": -8.29787358678874,
-      "conviction": "buy_signal",
-      "status": "bought",
-      "news_bad": false
-    }
-  ]
+  "stocks": []
 }
