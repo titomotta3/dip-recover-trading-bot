@@ -4,6 +4,6 @@
   "trade_dollars": 22000.0,
   "completed_trades": 87,
   "last_adjustment": "1 bad_news exit(s) (CRM); capital utilization low (33%) -> raised trade size to $22,000",
-  "updated_utc": "2026-12-17T18:15:28+00:00",
+  "updated_utc": "2026-12-17T22:14:23+00:00",
   "risk_exits": 127
 }

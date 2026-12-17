@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-17T18:15:28+00:00",
+  "updated_utc": "2026-12-17T22:14:23+00:00",
   "paper": true,
-  "equity": 614561.0,
+  "equity": 614877.83,
   "cash": 412250.6,
   "buying_power": 412250.6,
   "starting_equity": 500000.0,
@@ -19,91 +19,91 @@
   "positions": [
     {
       "symbol": "AMAT",
-      "name": "Applied Materials",
+      "name": "",
       "qty": 66.252558709,
       "avg_entry_price": 301.874982,
-      "current_price": 324.86,
+      "current_price": 320.25,
       "cost_basis": 19999.989968,
-      "market_value": 21522.806222,
-      "unrealized_pl": 1522.816254,
-      "unrealized_plpc": 7.614
+      "market_value": 21217.381927,
+      "unrealized_pl": 1217.391959,
+      "unrealized_plpc": 6.087
     },
     {
       "symbol": "COIN",
-      "name": "Coinbase",
+      "name": "",
       "qty": 201.490932903,
       "avg_entry_price": 99.26,
-      "current_price": 92.535,
+      "current_price": 92.33,
       "cost_basis": 19999.99,
-      "market_value": 18644.963476,
-      "unrealized_pl": -1355.026524,
-      "unrealized_plpc": -6.775
+      "market_value": 18603.657835,
+      "unrealized_pl": -1396.332165,
+      "unrealized_plpc": -6.981999999999999
     },
     {
       "symbol": "CVNA",
-      "name": "Carvana",
+      "name": "",
       "qty": 254.416819787,
       "avg_entry_price": 70.75,
-      "current_price": 77.76,
+      "current_price": 77.47,
       "cost_basis": 17999.99,
-      "market_value": 19783.451907,
-      "unrealized_pl": 1783.461907,
-      "unrealized_plpc": 9.908
+      "market_value": 19709.671029,
+      "unrealized_pl": 1709.681029,
+      "unrealized_plpc": 9.498
     },
     {
       "symbol": "DXCM",
-      "name": "Dexcom",
+      "name": "",
       "qty": 551.039950406,
       "avg_entry_price": 72.59,
-      "current_price": 78.9801,
+      "current_price": 79.74,
       "cost_basis": 39999.99,
-      "market_value": 43521.190387,
-      "unrealized_pl": 3521.200387,
-      "unrealized_plpc": 8.802999999999999
+      "market_value": 43939.925645,
+      "unrealized_pl": 3939.935645,
+      "unrealized_plpc": 9.85
     },
     {
       "symbol": "EME",
-      "name": "Emcor",
+      "name": "",
       "qty": 28.117076447,
       "avg_entry_price": 640.18,
-      "current_price": 678.7125,
+      "current_price": 678.0,
       "cost_basis": 17999.99,
-      "market_value": 19083.411248,
-      "unrealized_pl": 1083.421248,
-      "unrealized_plpc": 6.019
+      "market_value": 19063.377831,
+      "unrealized_pl": 1063.387831,
+      "unrealized_plpc": 5.908
     },
     {
       "symbol": "FSLR",
-      "name": "First Solar",
+      "name": "",
       "qty": 146.091964937,
       "avg_entry_price": 136.9,
-      "current_price": 147.255,
+      "current_price": 147.8,
       "cost_basis": 19999.99,
-      "market_value": 21512.772297,
-      "unrealized_pl": 1512.782297,
-      "unrealized_plpc": 7.564
+      "market_value": 21592.392418,
+      "unrealized_pl": 1592.402418,
+      "unrealized_plpc": 7.962
     },
     {
       "symbol": "HRL",
-      "name": "Hormel Foods",
+      "name": "",
       "qty": 2100.839810924,
       "avg_entry_price": 19.04,
-      "current_price": 18.385,
+      "current_price": 18.51,
       "cost_basis": 39999.99,
-      "market_value": 38623.939924,
-      "unrealized_pl": -1376.050076,
-      "unrealized_plpc": -3.44
+      "market_value": 38886.5449,
+      "unrealized_pl": -1113.4451,
+      "unrealized_plpc": -2.784
     },
     {
       "symbol": "MCHP",
-      "name": "Microchip Technology",
+      "name": "",
       "qty": 311.691948051,
       "avg_entry_price": 57.749294,
-      "current_price": 62.9399,
+      "current_price": 62.9284,
       "cost_basis": 17999.989945,
-      "market_value": 19617.860041,
-      "unrealized_pl": 1617.870096,
-      "unrealized_plpc": 8.988
+      "market_value": 19614.275584,
+      "unrealized_pl": 1614.285639,
+      "unrealized_plpc": 8.968
     }
   ],
   "adaptive_target_band_pct": [
