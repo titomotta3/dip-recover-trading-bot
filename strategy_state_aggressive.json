@@ -3,7 +3,7 @@
   "sell_threshold_pct": 15.0,
   "trade_dollars": 22000.0,
   "completed_trades": 87,
-  "last_adjustment": "1 bad_news exit(s) (CRM); capital utilization low (33%) -> raised trade size to $22,000",
-  "updated_utc": "2026-12-17T22:14:23+00:00",
+  "last_adjustment": "no change this run",
+  "updated_utc": "2026-12-18T18:01:11+00:00",
   "risk_exits": 127
 }

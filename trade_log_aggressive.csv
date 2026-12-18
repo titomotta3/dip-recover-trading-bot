@@ -429,3 +429,4 @@ timestamp_utc,action,symbol,detail
 2026-12-17T18:15:01+00:00,SELL,APP,gain=28.31% qty=57.560553732 reason=target_reached
 2026-12-17T18:15:02+00:00,SELL,AVGO,gain=27.48% qty=132.712021223 reason=target_reached
 2026-12-17T18:15:02+00:00,SELL,CRM,"gain=-8.89% qty=115.200679684 reason=bad_news:downgrade,downgraded"
+2026-12-18T18:01:11+00:00,BUY,SNDK,drop=-8.19% notional=$22000.00 news=clear(4)
