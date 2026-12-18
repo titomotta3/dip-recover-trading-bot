@@ -648,3 +648,5 @@ timestamp_utc,action,symbol,detail
 2026-12-17T18:14:05+00:00,SELL,CRM,"gain=-9.18% qty=114.836874138 reason=bad_news:downgrade,downgraded"
 2026-12-17T18:14:05+00:00,SELL,CVNA,gain=7.61% qty=276.548534292 reason=target_reached
 2026-12-17T18:14:05+00:00,SELL,FIS,gain=-15.72% qty=703.977120732 reason=stop_loss
+2026-12-18T18:00:18+00:00,BUY,SNDK,drop=-8.32% notional=$20000.00 news=clear(4)
+2026-12-18T18:00:18+00:00,BUY,WDC,drop=-5.33% notional=$20000.00 news=none
