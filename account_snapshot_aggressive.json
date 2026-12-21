@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-19T00:58:36+00:00",
+  "updated_utc": "2026-12-21T21:30:54+00:00",
   "paper": true,
-  "equity": 617975.43,
-  "cash": 390248.64,
-  "buying_power": 390248.64,
+  "equity": 618945.58,
+  "cash": 390248.63,
+  "buying_power": 390248.63,
   "starting_equity": 500000.0,
   "drop_threshold_pct": -8.0,
   "sell_threshold_pct": 15.0,
@@ -22,99 +22,99 @@
       "name": "",
       "qty": 66.252558709,
       "avg_entry_price": 301.874982,
-      "current_price": 328.0,
+      "current_price": 315.5,
       "cost_basis": 19999.989968,
-      "market_value": 21730.839257,
-      "unrealized_pl": 1730.849289,
-      "unrealized_plpc": 8.654
+      "market_value": 20902.682273,
+      "unrealized_pl": 902.692305,
+      "unrealized_plpc": 4.513
     },
     {
       "symbol": "COIN",
       "name": "",
       "qty": 201.490932903,
       "avg_entry_price": 99.26,
-      "current_price": 95.18,
+      "current_price": 96.99,
       "cost_basis": 19999.99,
-      "market_value": 19177.906994,
-      "unrealized_pl": -822.083006,
-      "unrealized_plpc": -4.109999999999999
+      "market_value": 19542.605582,
+      "unrealized_pl": -457.384418,
+      "unrealized_plpc": -2.287
     },
     {
       "symbol": "CVNA",
       "name": "",
       "qty": 254.416819787,
       "avg_entry_price": 70.75,
-      "current_price": 79.91,
+      "current_price": 81.05,
       "cost_basis": 17999.99,
-      "market_value": 20330.448069,
-      "unrealized_pl": 2330.458069,
-      "unrealized_plpc": 12.947000000000001
+      "market_value": 20620.483244,
+      "unrealized_pl": 2620.493244,
+      "unrealized_plpc": 14.557999999999998
     },
     {
       "symbol": "DXCM",
       "name": "",
       "qty": 551.039950406,
       "avg_entry_price": 72.59,
-      "current_price": 79.15,
+      "current_price": 80.29,
       "cost_basis": 39999.99,
-      "market_value": 43614.812075,
-      "unrealized_pl": 3614.822075,
-      "unrealized_plpc": 9.037
+      "market_value": 44242.997618,
+      "unrealized_pl": 4243.007618,
+      "unrealized_plpc": 10.607999999999999
     },
     {
       "symbol": "EME",
       "name": "",
       "qty": 28.117076447,
       "avg_entry_price": 640.18,
-      "current_price": 687.22,
+      "current_price": 690.3,
       "cost_basis": 17999.99,
-      "market_value": 19322.617276,
-      "unrealized_pl": 1322.627276,
-      "unrealized_plpc": 7.348000000000001
+      "market_value": 19409.217871,
+      "unrealized_pl": 1409.227871,
+      "unrealized_plpc": 7.829
     },
     {
       "symbol": "FSLR",
       "name": "",
       "qty": 146.091964937,
       "avg_entry_price": 136.9,
-      "current_price": 149.94,
+      "current_price": 153.28,
       "cost_basis": 19999.99,
-      "market_value": 21905.029223,
-      "unrealized_pl": 1905.039223,
-      "unrealized_plpc": 9.525
+      "market_value": 22392.976386,
+      "unrealized_pl": 2392.986386,
+      "unrealized_plpc": 11.965
     },
     {
       "symbol": "HRL",
       "name": "",
       "qty": 2100.839810924,
       "avg_entry_price": 19.04,
-      "current_price": 18.39,
+      "current_price": 18.41,
       "cost_basis": 39999.99,
-      "market_value": 38634.444123,
-      "unrealized_pl": -1365.545877,
-      "unrealized_plpc": -3.4139999999999997
+      "market_value": 38676.460919,
+      "unrealized_pl": -1323.529081,
+      "unrealized_plpc": -3.309
     },
     {
       "symbol": "MCHP",
       "name": "",
       "qty": 311.691948051,
       "avg_entry_price": 57.749294,
-      "current_price": 64.81,
+      "current_price": 64.74,
       "cost_basis": 17999.989945,
-      "market_value": 20200.755153,
-      "unrealized_pl": 2200.765208,
-      "unrealized_plpc": 12.225999999999999
+      "market_value": 20178.936717,
+      "unrealized_pl": 2178.946772,
+      "unrealized_plpc": 12.105
     },
     {
       "symbol": "SNDK",
       "name": "",
       "qty": 247.988050952,
       "avg_entry_price": 88.713911,
-      "current_price": 91.98,
+      "current_price": 91.66,
       "cost_basis": 21999.989881,
-      "market_value": 22809.940927,
-      "unrealized_pl": 809.951046,
-      "unrealized_plpc": 3.682
+      "market_value": 22730.58475,
+      "unrealized_pl": 730.594869,
+      "unrealized_plpc": 3.321
     }
   ],
   "adaptive_target_band_pct": [
