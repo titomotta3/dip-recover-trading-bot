@@ -650,3 +650,16 @@ timestamp_utc,action,symbol,detail
 2026-12-17T18:14:05+00:00,SELL,FIS,gain=-15.72% qty=703.977120732 reason=stop_loss
 2026-12-18T18:00:18+00:00,BUY,SNDK,drop=-8.32% notional=$20000.00 news=clear(4)
 2026-12-18T18:00:18+00:00,BUY,WDC,drop=-5.33% notional=$20000.00 news=none
+2026-12-22T19:50:12+00:00,SELL,COIN,"gain=-5.35% qty=201.612802419 reason=bad_news:downgrade,downgraded"
+2026-12-22T19:50:42+00:00,BUY,AMD,drop=-6.67% notional=$20000.00 news=clear(2)
+2026-12-22T19:50:42+00:00,BUY,CDNS,drop=-12.56% notional=$20000.00 news=none
+2026-12-22T19:50:42+00:00,BUY,CIEN,drop=-6.97% notional=$20000.00 news=none
+2026-12-22T19:50:43+00:00,BUY,COHR,drop=-13.52% notional=$20000.00 news=none
+2026-12-22T19:50:43+00:00,BUY,KLAC,drop=-5.86% notional=$20000.00 news=clear(2)
+2026-12-22T19:50:43+00:00,BUY,LRCX,drop=-5.90% notional=$20000.00 news=clear(2)
+2026-12-22T19:50:43+00:00,BUY,LITE,drop=-8.75% notional=$20000.00 news=none
+2026-12-22T19:50:43+00:00,BUY,MRVL,drop=-8.36% notional=$20000.00 news=clear(5)
+2026-12-22T19:50:43+00:00,BUY,MPWR,drop=-7.57% notional=$20000.00 news=none
+2026-12-22T19:50:44+00:00,BUY,SN,drop=-9.02% notional=$20000.00 news=none
+2026-12-22T19:50:44+00:00,BUY,SNPS,drop=-9.58% notional=$20000.00 news=clear(2)
+2026-12-22T19:50:44+00:00,BUY,VRT,drop=-7.08% notional=$20000.00 news=none
