@@ -1,9 +1,9 @@
 {
   "drop_threshold_pct": -8.0,
-  "sell_threshold_pct": 15.0,
+  "sell_threshold_pct": 14.5,
   "trade_dollars": 22000.0,
-  "completed_trades": 87,
-  "last_adjustment": "1 bad_news exit(s) (COIN)",
-  "updated_utc": "2026-12-23T00:01:11+00:00",
-  "risk_exits": 128
+  "completed_trades": 88,
+  "last_adjustment": "1 bad_news exit(s) (SN); CVNA barely cleared target -> lowered sell target to 14.5%",
+  "updated_utc": "2026-12-23T19:30:49+00:00",
+  "risk_exits": 129
 }
