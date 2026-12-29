@@ -1,121 +1,58 @@
 {
-  "updated_utc": "2026-12-23T19:29:47+00:00",
+  "updated_utc": "2026-12-29T20:39:40+00:00",
   "drop_threshold_pct": -5.0,
   "high_conviction_pct": -8.0,
   "stocks": [
     {
-      "symbol": "TER",
-      "name": "Teradyne",
-      "sector": "Information Technology",
-      "pct_change": -8.67340782332257,
-      "conviction": "high",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "CSGP",
-      "name": "CoStar Group",
-      "sector": "Real Estate",
-      "pct_change": -5.9613652816042135,
-      "conviction": "buy_signal",
-      "status": "bought",
-      "news_bad": false
-    },
-    {
-      "symbol": "Q",
-      "name": "Qnity Electronics",
-      "sector": "Information Technology",
-      "pct_change": -5.32095963257369,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "KEYS",
-      "name": "Keysight Technologies",
-      "sector": "Information Technology",
-      "pct_change": -5.189443939006755,
-      "conviction": "buy_signal",
-      "status": "blocked_sector_cap",
-      "news_bad": false
-    },
-    {
-      "symbol": "AXON",
-      "name": "Axon Enterprise",
-      "sector": "Industrials",
-      "pct_change": -5.107011429851471,
-      "conviction": "buy_signal",
-      "status": "bought",
-      "news_bad": false
-    },
-    {
-      "symbol": "SN",
-      "name": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "pct_change": -4.479793999121066,
-      "conviction": "watching",
-      "status": "watching",
-      "news_bad": null
-    },
-    {
-      "symbol": "NCLH",
-      "name": "Norwegian Cruise Line Holdings",
-      "sector": "Consumer Discretionary",
-      "pct_change": -4.080040835501984,
-      "conviction": "watching",
-      "status": "watching",
-      "news_bad": null
-    },
-    {
       "symbol": "MU",
       "name": "Micron Technology",
       "sector": "Information Technology",
-      "pct_change": -3.8512496948242188,
+      "pct_change": -4.604291386637991,
       "conviction": "watching",
       "status": "watching",
       "news_bad": null
     },
     {
-      "symbol": "DDOG",
-      "name": "Datadog",
-      "sector": "Information Technology",
-      "pct_change": -3.835603925965198,
+      "symbol": "RDDT",
+      "name": "Reddit",
+      "sector": "Communication Services",
+      "pct_change": -4.220917528615335,
       "conviction": "watching",
       "status": "watching",
       "news_bad": null
     },
     {
-      "symbol": "INTC",
-      "name": "Intel",
+      "symbol": "TER",
+      "name": "Teradyne",
       "sector": "Information Technology",
-      "pct_change": -3.8091233767802857,
+      "pct_change": -3.3456129810104818,
       "conviction": "watching",
       "status": "watching",
       "news_bad": null
     },
     {
-      "symbol": "ON",
-      "name": "ON Semiconductor",
-      "sector": "Information Technology",
-      "pct_change": -3.6302263150883056,
+      "symbol": "PODD",
+      "name": "Insulet Corporation",
+      "sector": "Health Care",
+      "pct_change": -3.134988521966833,
       "conviction": "watching",
       "status": "watching",
       "news_bad": null
     },
     {
-      "symbol": "FLEX",
-      "name": "Flex Ltd.",
-      "sector": "Information Technology",
-      "pct_change": -3.5310294730364857,
+      "symbol": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "Health Care",
+      "pct_change": -3.0330628566437587,
       "conviction": "watching",
       "status": "watching",
       "news_bad": null
     },
     {
-      "symbol": "JBL",
-      "name": "Jabil",
-      "sector": "Information Technology",
-      "pct_change": -3.528539952445252,
+      "symbol": "SKYD",
+      "name": "Skydance",
+      "sector": "Communication Services",
+      "pct_change": -3.026910935586571,
       "conviction": "watching",
       "status": "watching",
       "news_bad": null
