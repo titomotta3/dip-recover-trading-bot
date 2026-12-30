@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-30T01:38:45+00:00",
+  "updated_utc": "2026-12-30T20:07:01+00:00",
   "paper": true,
-  "equity": 617993.36,
-  "cash": 275925.97,
-  "buying_power": 275925.97,
+  "equity": 611328.94,
+  "cash": 275925.52,
+  "buying_power": 275925.52,
   "starting_equity": 500000.0,
   "drop_threshold_pct": -8.0,
   "sell_threshold_pct": 14.5,
@@ -19,135 +19,135 @@
   "positions": [
     {
       "symbol": "AMAT",
-      "name": "",
+      "name": "Applied Materials",
       "qty": 66.252558709,
       "avg_entry_price": 301.874982,
-      "current_price": 299.74,
+      "current_price": 288.8899,
       "cost_basis": 19999.989968,
-      "market_value": 19858.541947,
-      "unrealized_pl": -141.448021,
-      "unrealized_plpc": -0.707
+      "market_value": 19139.69506,
+      "unrealized_pl": -860.294908,
+      "unrealized_plpc": -4.301
     },
     {
       "symbol": "CDNS",
-      "name": "",
+      "name": "Cadence Design Systems",
       "qty": 156.083682156,
       "avg_entry_price": 281.9,
-      "current_price": 279.0,
+      "current_price": 271.4,
       "cost_basis": 43999.99,
-      "market_value": 43547.347322,
-      "unrealized_pl": -452.642678,
-      "unrealized_plpc": -1.0290000000000001
+      "market_value": 42361.111337,
+      "unrealized_pl": -1638.878663,
+      "unrealized_plpc": -3.7249999999999996
     },
     {
       "symbol": "COHR",
-      "name": "",
+      "name": "Coherent Corp.",
       "qty": 178.71645004,
       "avg_entry_price": 246.2,
-      "current_price": 247.79,
+      "current_price": 242.465,
       "cost_basis": 43999.99,
-      "market_value": 44284.149155,
-      "unrealized_pl": 284.159155,
-      "unrealized_plpc": 0.6459999999999999
+      "market_value": 43332.484059,
+      "unrealized_pl": -667.505941,
+      "unrealized_plpc": -1.517
     },
     {
       "symbol": "DXCM",
-      "name": "",
+      "name": "Dexcom",
       "qty": 551.039950406,
       "avg_entry_price": 72.59,
-      "current_price": 82.13,
+      "current_price": 81.26,
       "cost_basis": 39999.99,
-      "market_value": 45256.911127,
-      "unrealized_pl": 5256.921127,
-      "unrealized_plpc": 13.142000000000001
+      "market_value": 44777.50637,
+      "unrealized_pl": 4777.51637,
+      "unrealized_plpc": 11.944
     },
     {
       "symbol": "EME",
-      "name": "",
+      "name": "Emcor",
       "qty": 28.117076447,
       "avg_entry_price": 640.18,
-      "current_price": 688.13,
+      "current_price": 682.04,
       "cost_basis": 17999.99,
-      "market_value": 19348.203815,
-      "unrealized_pl": 1348.213815,
-      "unrealized_plpc": 7.489999999999999
+      "market_value": 19176.97082,
+      "unrealized_pl": 1176.98082,
+      "unrealized_plpc": 6.539000000000001
     },
     {
       "symbol": "FSLR",
-      "name": "",
+      "name": "First Solar",
       "qty": 146.091964937,
       "avg_entry_price": 136.9,
-      "current_price": 149.5,
+      "current_price": 145.68,
       "cost_basis": 19999.99,
-      "market_value": 21840.748758,
-      "unrealized_pl": 1840.758758,
-      "unrealized_plpc": 9.203999999999999
+      "market_value": 21282.677452,
+      "unrealized_pl": 1282.687452,
+      "unrealized_plpc": 6.413
     },
     {
       "symbol": "HRL",
-      "name": "",
+      "name": "Hormel Foods",
       "qty": 2100.839810924,
       "avg_entry_price": 19.04,
-      "current_price": 18.84,
+      "current_price": 18.57,
       "cost_basis": 39999.99,
-      "market_value": 39579.822038,
-      "unrealized_pl": -420.167962,
-      "unrealized_plpc": -1.05
+      "market_value": 39012.595289,
+      "unrealized_pl": -987.394711,
+      "unrealized_plpc": -2.468
     },
     {
       "symbol": "LITE",
-      "name": "",
+      "name": "Lumentum",
       "qty": 34.955574622,
       "avg_entry_price": 629.37,
-      "current_price": 626.0,
+      "current_price": 615.625,
       "cost_basis": 21999.99,
-      "market_value": 21882.189713,
-      "unrealized_pl": -117.800287,
-      "unrealized_plpc": -0.5349999999999999
+      "market_value": 21519.525627,
+      "unrealized_pl": -480.464373,
+      "unrealized_plpc": -2.1839999999999997
     },
     {
       "symbol": "MRVL",
-      "name": "",
+      "name": "Marvell Technology",
       "qty": 137.199812909,
       "avg_entry_price": 160.35,
-      "current_price": 159.02,
+      "current_price": 156.83,
       "cost_basis": 21999.99,
-      "market_value": 21817.514249,
-      "unrealized_pl": -182.475751,
-      "unrealized_plpc": -0.8290000000000001
+      "market_value": 21517.046659,
+      "unrealized_pl": -482.943341,
+      "unrealized_plpc": -2.1950000000000003
     },
     {
       "symbol": "SNDK",
-      "name": "",
+      "name": "Sandisk",
       "qty": 247.988050952,
       "avg_entry_price": 88.713911,
-      "current_price": 86.97,
+      "current_price": 85.395,
       "cost_basis": 21999.989881,
-      "market_value": 21567.520791,
-      "unrealized_pl": -432.46909,
-      "unrealized_plpc": -1.966
+      "market_value": 21176.939611,
+      "unrealized_pl": -823.05027,
+      "unrealized_plpc": -3.7409999999999997
     },
     {
       "symbol": "SNPS",
-      "name": "",
+      "name": "Synopsys",
       "qty": 51.48002808,
       "avg_entry_price": 427.35,
-      "current_price": 418.8,
+      "current_price": 407.655,
       "cost_basis": 21999.99,
-      "market_value": 21559.83576,
-      "unrealized_pl": -440.15424,
-      "unrealized_plpc": -2.001
+      "market_value": 20986.090847,
+      "unrealized_pl": -1013.899153,
+      "unrealized_plpc": -4.609
     },
     {
       "symbol": "TER",
-      "name": "",
+      "name": "Teradyne",
       "qty": 98.017331254,
       "avg_entry_price": 224.45,
-      "current_price": 219.6,
+      "current_price": 215.48,
       "cost_basis": 21999.99,
-      "market_value": 21524.605943,
-      "unrealized_pl": -475.384057,
-      "unrealized_plpc": -2.161
+      "market_value": 21120.774539,
+      "unrealized_pl": -879.215461,
+      "unrealized_plpc": -3.9960000000000004
     }
   ],
   "adaptive_target_band_pct": [
