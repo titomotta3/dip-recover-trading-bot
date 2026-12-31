@@ -667,3 +667,4 @@ timestamp_utc,action,symbol,detail
 2026-12-23T19:29:45+00:00,BUY,AXON,drop=-5.11% notional=$20000.00 news=none
 2026-12-23T19:29:46+00:00,BUY,CSGP,drop=-5.96% notional=$20000.00 news=none
 2026-12-30T20:06:09+00:00,BUY,SKYD,drop=-5.88% notional=$20000.00 news=clear(1)
+2026-12-31T20:26:47+00:00,BUY,NCLH,drop=-5.45% notional=$20000.00 news=none
