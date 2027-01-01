@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2027-01-01T01:31:38+00:00",
+  "updated_utc": "2027-01-01T20:42:04+00:00",
   "paper": true,
-  "equity": 553342.64,
-  "cash": 8429.63,
-  "buying_power": 8429.63,
+  "equity": 553799.23,
+  "cash": 8429.62,
+  "buying_power": 8429.62,
   "starting_equity": 500000.0,
   "drop_threshold_pct": -5.0,
   "sell_threshold_pct": 7.0,
@@ -33,22 +33,22 @@
       "name": "",
       "qty": 61.663655423,
       "avg_entry_price": 324.34,
-      "current_price": 285.7051,
+      "current_price": 286.24,
       "cost_basis": 19999.99,
-      "market_value": 17617.620839,
-      "unrealized_pl": -2382.369161,
-      "unrealized_plpc": -11.912
+      "market_value": 17650.604728,
+      "unrealized_pl": -2349.385272,
+      "unrealized_plpc": -11.747
     },
     {
       "symbol": "AMD",
       "name": "",
       "qty": 42.432575211,
       "avg_entry_price": 471.335758,
-      "current_price": 465.01,
+      "current_price": 466.37,
       "cost_basis": 19999.990001,
-      "market_value": 19731.571799,
-      "unrealized_pl": -268.418202,
-      "unrealized_plpc": -1.3419999999999999
+      "market_value": 19789.280101,
+      "unrealized_pl": -210.7099,
+      "unrealized_plpc": -1.054
     },
     {
       "symbol": "AME",
@@ -66,66 +66,66 @@
       "name": "",
       "qty": 47.261843442,
       "avg_entry_price": 423.174141,
-      "current_price": 423.43,
+      "current_price": 423.08,
       "cost_basis": 19999.990001,
-      "market_value": 20012.082369,
-      "unrealized_pl": 12.092368,
-      "unrealized_plpc": 0.06
+      "market_value": 19995.540723,
+      "unrealized_pl": -4.449278,
+      "unrealized_plpc": -0.022000000000000002
     },
     {
       "symbol": "BKR",
       "name": "",
       "qty": 400.721097976,
       "avg_entry_price": 49.91,
-      "current_price": 48.48,
+      "current_price": 47.83,
       "cost_basis": 19999.99,
-      "market_value": 19426.95883,
-      "unrealized_pl": -573.03117,
-      "unrealized_plpc": -2.8649999999999998
+      "market_value": 19166.490116,
+      "unrealized_pl": -833.499884,
+      "unrealized_plpc": -4.168
     },
     {
       "symbol": "CDNS",
       "name": "",
       "qty": 70.914406268,
       "avg_entry_price": 282.03,
-      "current_price": 270.1979,
+      "current_price": 268.19,
       "cost_basis": 19999.99,
-      "market_value": 19160.923653,
-      "unrealized_pl": -839.066347,
-      "unrealized_plpc": -4.195
+      "market_value": 19018.534617,
+      "unrealized_pl": -981.455383,
+      "unrealized_plpc": -4.907
     },
     {
       "symbol": "CIEN",
       "name": "",
       "qty": 73.131453854,
       "avg_entry_price": 273.48,
-      "current_price": 253.2,
+      "current_price": 254.4,
       "cost_basis": 19999.99,
-      "market_value": 18516.884116,
-      "unrealized_pl": -1483.105884,
-      "unrealized_plpc": -7.416
+      "market_value": 18604.64186,
+      "unrealized_pl": -1395.34814,
+      "unrealized_plpc": -6.977
     },
     {
       "symbol": "COHR",
       "name": "",
       "qty": 81.221531838,
       "avg_entry_price": 246.24,
-      "current_price": 237.96,
+      "current_price": 239.46,
       "cost_basis": 19999.99,
-      "market_value": 19327.475716,
-      "unrealized_pl": -672.514284,
-      "unrealized_plpc": -3.363
+      "market_value": 19449.308014,
+      "unrealized_pl": -550.681986,
+      "unrealized_plpc": -2.753
     },
     {
       "symbol": "CSGP",
       "name": "",
       "qty": 641.848202824,
       "avg_entry_price": 31.16,
-      "current_price": 30.52,
+      "current_price": 30.91,
       "cost_basis": 19999.99,
-      "market_value": 19589.20715,
-      "unrealized_pl": -410.78285,
-      "unrealized_plpc": -2.054
+      "market_value": 19839.527949,
+      "unrealized_pl": -160.462051,
+      "unrealized_plpc": -0.8019999999999999
     },
     {
       "symbol": "DXCM",
@@ -154,11 +154,11 @@
       "name": "",
       "qty": 1051.426169206,
       "avg_entry_price": 19.021773,
-      "current_price": 18.7253,
+      "current_price": 18.64,
       "cost_basis": 19999.989917,
-      "market_value": 19688.270446,
-      "unrealized_pl": -311.719471,
-      "unrealized_plpc": -1.559
+      "market_value": 19598.583794,
+      "unrealized_pl": -401.406123,
+      "unrealized_plpc": -2.007
     },
     {
       "symbol": "HUBB",
@@ -176,22 +176,22 @@
       "name": "",
       "qty": 562.113265879,
       "avg_entry_price": 35.58,
-      "current_price": 33.0078,
+      "current_price": 33.01,
       "cost_basis": 19999.99,
-      "market_value": 18554.122257,
-      "unrealized_pl": -1445.867743,
-      "unrealized_plpc": -7.228999999999999
+      "market_value": 18555.358907,
+      "unrealized_pl": -1444.631093,
+      "unrealized_plpc": -7.223
     },
     {
       "symbol": "KLAC",
       "name": "",
       "qty": 144.48248212,
       "avg_entry_price": 138.425017,
-      "current_price": 133.9648,
+      "current_price": 134.24,
       "cost_basis": 19999.990044,
-      "market_value": 19355.566821,
-      "unrealized_pl": -644.423223,
-      "unrealized_plpc": -3.222
+      "market_value": 19395.3284,
+      "unrealized_pl": -604.661644,
+      "unrealized_plpc": -3.023
     },
     {
       "symbol": "LDOS",
@@ -209,121 +209,121 @@
       "name": "",
       "qty": 31.798003084,
       "avg_entry_price": 628.97,
-      "current_price": 602.78,
+      "current_price": 605.44,
       "cost_basis": 19999.99,
-      "market_value": 19167.200299,
-      "unrealized_pl": -832.789701,
-      "unrealized_plpc": -4.164000000000001
+      "market_value": 19251.782987,
+      "unrealized_pl": -748.207013,
+      "unrealized_plpc": -3.7409999999999997
     },
     {
       "symbol": "LRCX",
       "name": "",
       "qty": 111.229939387,
       "avg_entry_price": 179.807614,
-      "current_price": 171.86,
+      "current_price": 172.29,
       "cost_basis": 19999.990007,
-      "market_value": 19115.977383,
-      "unrealized_pl": -884.012624,
-      "unrealized_plpc": -4.42
+      "market_value": 19163.806257,
+      "unrealized_pl": -836.18375,
+      "unrealized_plpc": -4.181
     },
     {
       "symbol": "MPWR",
       "name": "",
       "qty": 14.11143097,
       "avg_entry_price": 1417.29,
-      "current_price": 1385.0,
+      "current_price": 1383.47,
       "cost_basis": 19999.989999,
-      "market_value": 19544.331893,
-      "unrealized_pl": -455.658106,
-      "unrealized_plpc": -2.278
+      "market_value": 19522.741404,
+      "unrealized_pl": -477.248595,
+      "unrealized_plpc": -2.386
     },
     {
       "symbol": "MRVL",
       "name": "",
       "qty": 124.742655772,
       "avg_entry_price": 160.33,
-      "current_price": 155.0434,
+      "current_price": 155.54,
       "cost_basis": 19999.99,
-      "market_value": 19340.525476,
-      "unrealized_pl": -659.464524,
-      "unrealized_plpc": -3.2969999999999997
+      "market_value": 19402.472679,
+      "unrealized_pl": -597.517321,
+      "unrealized_plpc": -2.988
     },
     {
       "symbol": "NCLH",
       "name": "",
       "qty": 1176.47,
       "avg_entry_price": 17.0,
-      "current_price": 17.05,
+      "current_price": 17.06,
       "cost_basis": 19999.99,
-      "market_value": 20058.8135,
-      "unrealized_pl": 58.8235,
-      "unrealized_plpc": 0.294
+      "market_value": 20070.5782,
+      "unrealized_pl": 70.5882,
+      "unrealized_plpc": 0.35300000000000004
     },
     {
       "symbol": "SKYD",
       "name": "",
       "qty": 2444.986552567,
       "avg_entry_price": 8.18,
-      "current_price": 8.04,
+      "current_price": 8.03,
       "cost_basis": 19999.99,
-      "market_value": 19657.691883,
-      "unrealized_pl": -342.298117,
-      "unrealized_plpc": -1.711
+      "market_value": 19633.242017,
+      "unrealized_pl": -366.747983,
+      "unrealized_plpc": -1.8339999999999999
     },
     {
       "symbol": "SNDK",
       "name": "",
       "qty": 225.789206277,
       "avg_entry_price": 88.578149,
-      "current_price": 83.6543,
+      "current_price": 83.77,
       "cost_basis": 19999.989956,
-      "market_value": 18888.237999,
-      "unrealized_pl": -1111.751957,
-      "unrealized_plpc": -5.559
+      "market_value": 18914.36181,
+      "unrealized_pl": -1085.628146,
+      "unrealized_plpc": -5.428
     },
     {
       "symbol": "SNPS",
       "name": "",
       "qty": 46.816455992,
       "avg_entry_price": 427.2,
-      "current_price": 405.08,
+      "current_price": 405.27,
       "cost_basis": 19999.99,
-      "market_value": 18964.409993,
-      "unrealized_pl": -1035.580007,
-      "unrealized_plpc": -5.178
+      "market_value": 18973.30512,
+      "unrealized_pl": -1026.68488,
+      "unrealized_plpc": -5.133
     },
     {
       "symbol": "VRT",
       "name": "",
       "qty": 110.320425837,
       "avg_entry_price": 181.29,
-      "current_price": 175.55,
+      "current_price": 176.13,
       "cost_basis": 19999.99,
-      "market_value": 19366.750756,
-      "unrealized_pl": -633.239244,
-      "unrealized_plpc": -3.166
+      "market_value": 19430.736603,
+      "unrealized_pl": -569.253397,
+      "unrealized_plpc": -2.846
     },
     {
       "symbol": "WDC",
       "name": "",
       "qty": 55.56015779,
       "avg_entry_price": 359.97,
-      "current_price": 345.075,
+      "current_price": 346.05,
       "cost_basis": 19999.99,
-      "market_value": 19172.421449,
-      "unrealized_pl": -827.568551,
-      "unrealized_plpc": -4.138
+      "market_value": 19226.592603,
+      "unrealized_pl": -773.397397,
+      "unrealized_plpc": -3.8670000000000004
     },
     {
       "symbol": "XYZ",
       "name": "",
       "qty": 264.445193706,
       "avg_entry_price": 75.63,
-      "current_price": 71.45,
+      "current_price": 71.68,
       "cost_basis": 19999.99,
-      "market_value": 18894.60909,
-      "unrealized_pl": -1105.38091,
-      "unrealized_plpc": -5.527
+      "market_value": 18955.431485,
+      "unrealized_pl": -1044.558515,
+      "unrealized_plpc": -5.223
     }
   ]
 }
